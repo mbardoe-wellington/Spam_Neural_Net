@@ -94,7 +94,7 @@ if __name__ == "__main__":
 Run it. If you see an import error, install dependencies:
 
 ```bash
-python -m pip install numpy scikit-learn
+pip install -r requirements.txt
 ```
 
 ---
